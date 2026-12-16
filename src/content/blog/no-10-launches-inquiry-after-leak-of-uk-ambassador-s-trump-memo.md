@@ -1,7 +1,7 @@
 ---
 title: "No 10 launches inquiry after leak of UK ambassador's Trump memo"
 description: "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador."
-publishDate: "2026-12-15"
+publishDate: "2026-12-16"
 ---
 
 The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
